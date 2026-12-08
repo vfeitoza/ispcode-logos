@@ -9,7 +9,7 @@ Coleção padronizada de logotipos de marcas e serviços populares, pronta para 
 | Formato | PNG |
 | Dimensões | 512 × 512 px |
 | Fundo | Transparente nas imagens originalmente não quadradas (centralizadas, sem distorção) |
-| Total | 42 logotipos |
+| Total | 46 logotipos |
 
 ## Como usar
 
@@ -115,7 +115,16 @@ https://raw.githubusercontent.com/vfeitoza/ispcode-logos/main/<NOME-DO-ARQUIVO>.
 | <img src="magalu.png" width="48" height="48" alt="magalu"> | `magalu.png` | [link](https://raw.githubusercontent.com/vfeitoza/ispcode-logos/main/magalu.png) |
 | <img src="mercado-livre.png" width="48" height="48" alt="mercado-livre"> | `mercado-livre.png` | [link](https://raw.githubusercontent.com/vfeitoza/ispcode-logos/main/mercado-livre.png) |
 | <img src="olx.png" width="48" height="48" alt="olx"> | `olx.png` | [link](https://raw.githubusercontent.com/vfeitoza/ispcode-logos/main/olx.png) |
+| <img src="shopee.png" width="48" height="48" alt="shopee"> | `shopee.png` | [link](https://raw.githubusercontent.com/vfeitoza/ispcode-logos/main/shopee.png) |
 | <img src="uol.png" width="48" height="48" alt="uol"> | `uol.png` | [link](https://raw.githubusercontent.com/vfeitoza/ispcode-logos/main/uol.png) |
+
+### DNS públicos
+
+| Logo | Arquivo | URL |
+|:---:|---|---|
+| <img src="dns-1.1.1.1.png" width="48" height="48" alt="DNS Cloudflare 1.1.1.1"> | `dns-1.1.1.1.png` | [link](https://raw.githubusercontent.com/vfeitoza/ispcode-logos/main/dns-1.1.1.1.png) |
+| <img src="dns-8.8.8.8.png" width="48" height="48" alt="DNS Google 8.8.8.8"> | `dns-8.8.8.8.png` | [link](https://raw.githubusercontent.com/vfeitoza/ispcode-logos/main/dns-8.8.8.8.png) |
+| <img src="dns-9.9.9.9.png" width="48" height="48" alt="DNS Quad9 9.9.9.9"> | `dns-9.9.9.9.png` | [link](https://raw.githubusercontent.com/vfeitoza/ispcode-logos/main/dns-9.9.9.9.png) |
 
 ## Contribuindo
 
